@@ -1,6 +1,6 @@
 Welcome to the WINGS wiki!
 ### Background
-- [Background]()
+- [Background](https://github.com/UMN-Rocket-Team/WINGS/wiki/Background)
 
 ### Purpose Statement
 - [Purpose Statement]()
