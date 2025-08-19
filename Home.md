@@ -12,9 +12,10 @@ Welcome to the WINGS wiki!
 - [Flight Setup](https://github.com/UMN-Rocket-Team/WINGS/wiki/User-Manual-Description#flight-setup)
 
 ### Tech Stack
--  [Tech Stack]()
+-  [Tech Stack](https://github.com/UMN-Rocket-Team/WINGS/wiki/Tech-Stack)
 
 ### Interface Descriptions
 
-- [Display Components]()
-- [Communications Devices]()
+- [Interface Descriptions](https://github.com/UMN-Rocket-Team/WINGS/wiki/Interface-Descriptions)
+- [Display Components](https://github.com/UMN-Rocket-Team/WINGS/wiki/Interface-Descriptions#display-components)
+- [Communications Devices](https://github.com/UMN-Rocket-Team/WINGS/wiki/Interface-Descriptions#communications-devices)
