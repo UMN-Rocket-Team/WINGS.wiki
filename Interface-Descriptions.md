@@ -53,5 +53,29 @@ You will want to only update your display when new packets have been received, t
 
 ## Communications Devices
 
+The communications devices in this codebase are implemented using two main interfaces: adapters and parsers. Adapters handle the physical connection to a communications device, like a serial port or a USB device, while parsers translate the raw data from that device into usable packets.
+
+### Adapters
+
+All adapters must implement the `CommsIF` trait in `communication_manager.rs`. Each adapter is responsible for handling the physical connection to a specific type of communications device. For example, `SerialPortAdapter` connects to serial ports and `AimAdapter` connects to a specific HID device.
 
 
+| Name | Method |
+|--- | ---|
+| `new()` | Creates a new instance of the adapter. |
+| `init_device()` | Initializes the connection to the physical device.|
+| `write_port()` | Writes raw data to the physical device. |
+| `is_init()` | Returns a boolean indicating whether the device is initialized. |
+| `set_id()` | Sets a unique ID for the adapter instance. |
+| `get_id()` | Retrieves the unique ID of the adapter. |
+| `get_type()` | Returns a string representing the type of device (e.g., "SerialPort", "AimXtra"). |
+| `get_device_raw_data()` | Reads raw byte data from the device and appends it to a `data_vector`. |
+| `parse_device_data()` | Passes the raw data to the device's corresponding parser to convert it into usable `Packet` objects. |
+
+### Parsers
+
+The parsers are responsible for taking the raw byte data received from an adapter and turning it into a structured `Packet`. Each adapter is associated with a specific parser. For example, `SerialPortAdapter` uses `SerialPacketParser` and `AimAdapter` uses `AimParser`.
+
+A parser's main job is to identify and extract complete, valid packets from the stream of raw data. This often involves looking for specific start and end sequences, calculating checksums, and handling any protocol-specific details to ensure the data is correctly interpreted.
+
+For example, `SerialPacketParser` takes raw data and "pushes" it to its internal buffer before parsing it, while `AimParser` directly parses a complete "transmission" that is read from the HID device.
