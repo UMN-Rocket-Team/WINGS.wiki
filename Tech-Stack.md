@@ -1,5 +1,7 @@
 # Tech Stack
 
+![wings-tech-stack](https://github.com/user-attachments/assets/566cf511-9635-413d-906a-313c7ddd4aba)
+
 Wings is built on the [Tauri](https://v2.tauri.app/start/) Framework.
 
 For those who are unfamiliar, a framework is essentially an existing set of libraries and files that help you accomplish a specific task (like building an app or setting up a server or website). Tauri is meant to simplify cross-platform app development by allowing us to display an HTML page as our front end.
