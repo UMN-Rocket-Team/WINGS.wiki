@@ -16,7 +16,7 @@ Welcome to the WINGS wiki!
 
 ### Architecture Diagrams
 - [Conceptual Architecture Diagram (High Level)](https://github.com/UMN-Rocket-Team/WINGS/wiki/Conceptual-Architecture-Diagram-(High-Level))
-- [Back-end Architecture Diagram]()
+- [Back-end Architecture Diagram](https://github.com/UMN-Rocket-Team/WINGS/wiki/Back%E2%80%90end-Architecture-Diagram)
 
 ### Interface Descriptions
 
